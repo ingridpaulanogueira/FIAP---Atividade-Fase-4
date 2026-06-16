@@ -1,0 +1,504 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f4f4;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 220px;
+    background: #3483fa;
+    color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+.logo {
+    padding: 20px;
+    font-size: 24px;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar li {
+    padding: 14px 20px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.sidebar li:hover {
+    background: rgba(255,255,255,.15);
+}
+
+.sidebar li.active {
+    background: rgba(255,255,255,.25);
+}
+
+.logout {
+    margin-top: auto;
+    padding: 20px;
+}
+
+.content {
+    flex: 1;
+}
+
+.header {
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+    padding: 15px 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.welcome h3 {
+    font-size: 18px;
+}
+
+.welcome p {
+    font-size: 12px;
+    color: #777;
+}
+
+.search {
+    position: relative;
+    width: 400px;
+}
+
+.search input {
+    width: 100%;
+    height: 38px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 0 40px 0 15px;
+}
+
+.search span {
+    position: absolute;
+    right: 12px;
+    top: 10px;
+}
+
+.search .search-icon img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    display: block;
+}
+
+.user-area {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.page {
+    padding: 25px;
+}
+
+.back-link {
+    color: #3483fa;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.page h1 {
+    margin-top: 15px;
+    font-size: 34px;
+    color: #222;
+}
+
+.subtitle {
+    margin-top: 8px;
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.form-card {
+    background: #e8e8e8;
+    border-radius: 10px;
+    padding: 22px;
+}
+
+.transaction-type {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+.type-card {
+    background: white;
+    border-radius: 8px;
+    padding: 18px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border: 2px solid transparent;
+}
+
+.type-card.selected {
+    border-color: #3483fa;
+}
+
+.icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: #3483fa;
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 24px;
+}
+
+.type-card h3 {
+    font-size: 16px;
+    margin-bottom: 4px;
+}
+
+.type-card span {
+    font-size: 12px;
+    color: #777;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: #555;
+}
+
+.form-group input {
+    height: 42px;
+    border: none;
+    border-radius: 6px;
+    padding: 0 12px;
+    background: white;
+}
+
+.currency-input {
+    display: flex;
+    align-items: center;
+    background: white;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.currency-input span {
+    padding: 0 12px;
+    color: #666;
+}
+
+.currency-input input {
+    flex: 1;
+}
+
+.full-width {
+    margin-top: 20px;
+}
+
+textarea {
+    resize: none;
+    height: 100px;
+    border: none;
+    border-radius: 6px;
+    padding: 12px;
+    background: white;
+}
+
+.buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.btn-cancel {
+    background: #d9d9d9;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn-save {
+    background: #3483fa;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+}
+
+.transaction-type {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+.transaction-type input[type="radio"] {
+    display: none;
+}
+
+.type-card {
+    background: white;
+    border-radius: 8px;
+    padding: 18px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border: 2px solid transparent;
+    cursor: pointer;
+    transition: all .2s ease;
+}
+
+.type-card:hover {
+    border-color: #9ec5ff;
+}
+
+#despesa:checked + .type-card,
+#receita:checked + .type-card {
+    border-color: #3483fa;
+    box-shadow: 0 0 0 2px rgba(52, 131, 250, 0.15);
+}
+
+.icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: #3483fa;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+}
+
+.sidebar ul li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 20px;
+    cursor: pointer;
+}
+
+.sidebar ul li img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+.btn-save {
+    background: #3483fa;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-save img {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+}
+
+
+.user-area {
+    color: black;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.user-area img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+.profile img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #d9d9d9;
+    padding: 4px;
+    object-fit: cover;
+    display: block;
+}
+
+@media (max-width: 900px) {
+    .sidebar {
+        width: 80px;
+        align-items: center;
+    }
+
+    .logo {
+        padding: 14px;
+        font-size: 20px;
+        text-align: center;
+    }
+
+    .sidebar ul li {
+        padding: 12px 10px;
+        justify-content: center;
+    }
+
+    .sidebar ul li span {
+        display: none;
+    }
+
+    .sidebar ul li img {
+        width: 24px;
+        height: 24px;
+    }
+
+    .search {
+        width: 220px;
+    }
+
+    .page h1 {
+        font-size: 28px;
+    }
+
+    .form-card {
+        padding: 18px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .transaction-type {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .user-area span {
+        display: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        height: 60px;
+        flex-direction: row;
+        padding: 0 8px;
+        align-items: center;
+    }
+
+    .sidebar ul {
+        display: flex;
+        gap: 6px;
+        padding: 0 6px;
+    }
+
+    .sidebar ul li {
+        padding: 8px;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .logout {
+        margin-top: 0;
+        padding: 0 8px;
+    }
+
+    .header {
+        padding: 10px 12px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+    }
+
+    .user-area {
+        margin-left: 0;
+        justify-content: space-between;
+    }
+
+    .search {
+        width: 100%;
+        order: 2;
+    }
+
+    .page {
+        padding: 14px;
+    }
+
+    .page h1 {
+        font-size: 22px;
+    }
+
+    .form-card {
+        padding: 12px;
+    }
+
+    .currency-input input,
+    .form-group input,
+    textarea {
+        height: 44px;
+    }
+
+    .buttons {
+        flex-direction: column-reverse;
+        gap: 10px;
+        align-items: stretch;
+    }
+
+    .btn-save, .btn-cancel {
+        width: 100%;
+    }
+
+    .type-card {
+        padding: 12px;
+    }
+}

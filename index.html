@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade Fase 4</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <aside class="sidebar">
+            <div class="logo">
+                ☰
+            </div>
+
+            <nav>
+                <ul>
+                    <li class="active">
+                        <img src="images/home.png" alt="Início">
+                        <span>Início</span>
+                    </li>
+                    <li>
+                        <img src="images/carteira.png" alt="Transações">
+                        <span>Transações</span>
+                    </li>
+                    <li>
+                        <img src="images/metas.png" alt="Metas">
+                        <span>Metas</span>
+                    </li>
+                    <li>
+                        <img src="images/config.png" alt="Configurações">
+                        <span>Configurações</span>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="logout">
+                <ul>
+                    <li>
+                        <img src="images/exit.png">
+                        <span>Sair</span>
+                    </li>
+                </ul>
+            </div>
+        </aside>
+
+        <main class="content">
+            <header class="header">
+                <div class="welcome">
+                    <h3>Olá Ingrid</h3>
+                    <p>Organize suas finanças com facilidade</p>
+                </div>
+                <div class="search">
+                    <input type="text" placeholder="">
+                    <span class="search-icon"><img src="images/search.png" alt="Buscar"></span>
+                </div>
+                <div class="user-area">
+                    <img src="images/notification.png" alt="Início">
+                    <div class="profile">
+                        <img src="images/profile.png" alt="Início">
+                        <span>Ingrid</span>
+                    </div>
+                </div>
+            </header>
+
+            <section class="page">
+                <a href="#" class="back-link">
+                    ← Voltar para o Início
+                </a>
+
+                <h1>Nova transação</h1>
+
+                <p class="subtitle">
+                    Registre uma receita ou despesa para manter suas finanças organizadas.
+                </p>
+
+                <div class="form-card">
+                    <div class="transaction-type">
+                        <input type="radio" name="tipo" id="despesa" checked>
+                        <label for="despesa" class="type-card">
+                            <div class="icon">↓</div>
+                            <div>
+                                <h3>Despesa</h3>
+                                <span>Saída de dinheiro</span>
+                            </div>
+                        </label>
+                        <input type="radio" name="tipo" id="receita">
+                        <label for="receita" class="type-card">
+                            <div class="icon">↑</div>
+                            <div>
+                                <h3>Receita</h3>
+                                <span>Entrada de dinheiro</span>
+                            </div>
+                        </label>
+                    </div>
+
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label>Valor</label>
+                            <div class="currency-input">
+                                <span>R$</span>
+                                <input type="text" placeholder="0,00">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Categoria</label>
+                            <input type="text" placeholder="Selecione uma categoria">
+                        </div>
+
+                        <div class="form-group">
+                            <label>Data</label>
+                            <input type="text" placeholder="25/04/2026">
+                        </div>
+
+                        <div class="form-group">
+                            <label>Forma de pagamento</label>
+                            <input type="text" placeholder="Selecione uma forma de pagamento">
+                        </div>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label>Descrição (opcional)</label>
+                        <textarea></textarea>
+                    </div>
+
+                    <div class="buttons">
+                        <button class="btn-cancel">
+                            Cancelar
+                        </button>
+                        <button class="btn-save">
+                            <img src="images/save.png" alt="Início">
+                            <span>Salvar transação</span>
+                        </button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
